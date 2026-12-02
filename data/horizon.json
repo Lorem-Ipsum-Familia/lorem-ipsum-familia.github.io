@@ -1,0 +1,8 @@
+{
+  "version":"1.0.0",
+  "host":7777,
+  "ws-host":7778,
+  "main-url":"https://lorem-ipsum-familia.github.io/index.html",
+  "backup":"https://github.com/Lorem-Ipsum-Familia/ASSETS/backup",
+  "site-php":"https://horizon-winzhipu1.wasmer.app/"
+}
